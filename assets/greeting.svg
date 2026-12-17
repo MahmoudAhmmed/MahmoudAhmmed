@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="72" viewBox="0 0 680 72" role="img">
+  <title>Hi, I’m Mahmoud · Data Scientist &amp; AI Engineer</title>
+  <style>
+    text { font: 600 27px Consolas, "Liberation Mono", monospace; }
+    .line { fill: #84F3D9; }
+    .soft { fill: #78A8C4; }
+    .intro { clip-path: inset(0 0 0 0); }
+    .role { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .intro { animation: intro 9s steps(18, end) infinite; }
+      .role { opacity: 1; animation: role 9s steps(28, end) infinite; }
+      @keyframes intro {
+        0% { clip-path: inset(0 100% 0 0); }
+        18%, 39% { clip-path: inset(0 0 0 0); }
+        49%, 100% { clip-path: inset(0 100% 0 0); }
+      }
+      @keyframes role {
+        0%, 49% { clip-path: inset(0 100% 0 0); }
+        71%, 90% { clip-path: inset(0 0 0 0); }
+        99%, 100% { clip-path: inset(0 100% 0 0); }
+      }
+    }
+  </style>
+  <rect x=".5" y=".5" width="679" height="71" rx="10" fill="#0B192B" stroke="#24445C"/>
+  <text x="24" y="45" class="soft" aria-hidden="true">&gt;</text>
+  <text x="57" y="45" class="line intro" textLength="285" lengthAdjust="spacingAndGlyphs">Hi, I’m Mahmoud!</text>
+  <text x="57" y="45" class="line role" textLength="478" lengthAdjust="spacingAndGlyphs">Data Scientist &amp; AI Engineer</text>
+</svg>

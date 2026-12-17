@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="198" viewBox="0 0 960 198" role="img">
+<title>A meal description becomes a food ID and a weight</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#101c34"/><stop offset="1" stop-color="#041820"/></linearGradient>
+<linearGradient id="flow"><stop stop-color="#518aff"/><stop offset="1" stop-color="#53f1d1"/></linearGradient>
+<style>
+text{font-family:Arial,sans-serif;fill:#f4faff;font-size:27px;font-weight:bold}
+.k{font: bold 15px monospace;letter-spacing:2px;fill:#71dfda}
+.s{font: 18px Arial,sans-serif;fill:#b1c8dc}
+@media(prefers-reduced-motion:no-preference){.pulse{animation: slide 6s linear infinite}@keyframes slide{to{stroke-dashoffset:-886}}}
+</style></defs>
+<rect width="960" height="198" rx="15" fill="url(#bg)"/>
+<path d="M39 56H923" stroke="url(#flow)" opacity=".46" stroke-width="2"/>
+<path class="pulse" d="M39 56H923" stroke="#65ffe8" stroke-width="3" stroke-dasharray="46 840" stroke-linecap="round"/>
+<g fill="#061826" stroke="#53e6d1" stroke-width="3"><circle cx="39" cy="56" r="6"/><circle cx="357" cy="56" r="6"/><circle cx="680" cy="56" r="6"/></g>
+<text class="k" x="35" y="34">01 / MEAL TEXT</text>
+<text class="k" x="353" y="34">02 / EXTRACTION</text>
+<text class="k" x="676" y="34">03 / OUTPUT</text>
+<text x="125" y="111" text-anchor="middle" direction="rtl" xml:lang="ar" style="font-size:32px">ربع كيلو كفته</text>
+<text x="353" y="111">Kofta · ¼ kg</text>
+<text x="676" y="111" style="fill:#5bf7d9">kofta · 250 g</text>
+<text class="s" x="35" y="155">Egyptian Arabic</text>
+<text class="s" x="353" y="155">Food, quantity and unit</text>
+<text class="s" x="676" y="155">Food ID and weight</text>
+</svg>

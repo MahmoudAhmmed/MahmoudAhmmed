@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="279" viewBox="0 0 960 279" role="img">
+<title>Public GitHub contributions by week</title>
+<desc>52 weeks ending December 12, 2026, from the public GitHub profile. The highest weekly count was 47.</desc>
+<defs><linearGradient id="area" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#65EBD6" stop-opacity=".35"/><stop offset="1" stop-color="#65EBD6" stop-opacity=".02"/></linearGradient></defs>
+<rect x=".5" y=".5" width="959" height="278" rx="12" fill="#0B192B" stroke="#24445C"/>
+<text x="34" y="35" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#65EBD6">Weekly contributions</text>
+<text x="34" y="56" font-family="Arial,sans-serif" font-size="13" fill="#AFC4D8">Public GitHub activity · 52 weeks</text>
+<g font-family="Arial,sans-serif" font-size="12" fill="#DAE8F5">
+<path d="M64 227H916" stroke="#274058"/><text x="52" y="231" text-anchor="end">0</text>
+<path d="M64 197H916" stroke="#274058"/><text x="52" y="201" text-anchor="end">10</text>
+<path d="M64 167H916" stroke="#274058"/><text x="52" y="171" text-anchor="end">20</text>
+<path d="M64 138H916" stroke="#274058"/><text x="52" y="142" text-anchor="end">30</text>
+<path d="M64 108H916" stroke="#274058"/><text x="52" y="112" text-anchor="end">40</text>
+<path d="M64 78H916" stroke="#274058"/><text x="52" y="82" text-anchor="end">50</text>
+<text x="64" y="251" text-anchor="start">Dec 25</text>
+<text x="214" y="251" text-anchor="middle">Feb 26</text>
+<text x="348" y="251" text-anchor="middle">Apr 26</text>
+<text x="498" y="251" text-anchor="middle">Jun 26</text>
+<text x="649" y="251" text-anchor="middle">Aug 26</text>
+<text x="782" y="251" text-anchor="middle">Oct 26</text>
+<text x="916" y="251" text-anchor="end">Dec 26</text>
+</g>
+<polygon points="64,227 64,227 81,227 97,227 114,227 131,227 148,227 164,218 181,227 198,227 214,147 231,87 248,227 264,227 281,227 298,227 315,227 331,227 348,227 365,227 381,227 398,227 415,227 432,227 448,227 465,227 482,227 498,227 515,221 532,224 548,170 565,224 582,227 599,227 615,227 632,227 649,227 665,227 682,227 699,227 716,227 732,227 749,227 766,227 782,227 799,227 816,227 832,227 849,227 866,227 883,227 899,227 916,227 916,227" fill="url(#area)"/>
+<polyline points="64,227 81,227 97,227 114,227 131,227 148,227 164,218 181,227 198,227 214,147 231,87 248,227 264,227 281,227 298,227 315,227 331,227 348,227 365,227 381,227 398,227 415,227 432,227 448,227 465,227 482,227 498,227 515,221 532,224 548,170 565,224 582,227 599,227 615,227 632,227 649,227 665,227 682,227 699,227 716,227 732,227 749,227 766,227 782,227 799,227 816,227 832,227 849,227 866,227 883,227 899,227 916,227" stroke="#65EBD6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="164" cy="218" r="3.4" fill="#72CFFF"><title>Week of 2026-01-25 · 3 contributions</title></circle>
+<circle cx="214" cy="147" r="3.4" fill="#72CFFF"><title>Week of 2026-02-15 · 27 contributions</title></circle>
+<circle cx="231" cy="87" r="3.4" fill="#72CFFF"><title>Week of 2026-02-22 · 47 contributions</title></circle>
+<circle cx="515" cy="221" r="3.4" fill="#72CFFF"><title>Week of 2026-06-21 · 2 contributions</title></circle>
+<circle cx="532" cy="224" r="3.4" fill="#72CFFF"><title>Week of 2026-06-28 · 1 contributions</title></circle>
+<circle cx="548" cy="170" r="3.4" fill="#72CFFF"><title>Week of 2026-07-05 · 19 contributions</title></circle>
+<circle cx="565" cy="224" r="3.4" fill="#72CFFF"><title>Week of 2026-07-12 · 1 contributions</title></circle>
+</svg>
